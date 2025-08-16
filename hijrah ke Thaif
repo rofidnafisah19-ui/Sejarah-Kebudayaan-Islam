@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hijrah ke Thaif - Game Edukasi Islam</title>
+  <style>
+    body { font-family: 'Arial', sans-serif; background: #f0f7f4; color: #2c5f2d; text-align: center; }
+    .container { max-width: 800px; margin: 50px auto; padding: 20px; }
+    h1 { color: #1a535c; }
+    .btn { background: #1a535c; color: white; padding: 15px 30px; text-decoration: none; border-radius: 10px; display: inline-block; margin: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 Perjalanan Thaif</h1>
+    <p>Ikuti jejak Nabi Muhammad SAW saat beliau hijrah ke Thaif mencari perlindungan. Rasakan ujian, kesabaran, dan doa yang menggugah hati.</p>
+    <a href="game/index.html" class="btn">>Mainkan Sekarang</a>
+    <a href="materi.html" class="btn">Baca Kisahnya</a>
+    <p><small>Untuk siswa kelas 4 sd| Dikembangkan oleh [sdit darunnajah]</small></p>
+  </div>
+</body>
+</html>
